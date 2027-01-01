@@ -41,12 +41,9 @@ Cybersecurity Analyst opportunities.
 
 ## Cybersecurity Projects
 
-| Project | Technologies |
 
-| Active Directory Security Monitoring and Automated Incident Response 
-| Splunk, AD, Shuffle, Slack 
-| SOC Automation Home Lab
-| Wazuh, TheHive, Shuffle 
+| Active Directory Security Monitoring and Automated Incident Response | SOC Automation Home Lab |
+
 
 
 ## Completed Training
