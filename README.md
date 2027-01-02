@@ -41,7 +41,8 @@ Cybersecurity Analyst opportunities.
 
 ## Cybersecurity Projects
 
-| Active Directory Security Monitoring and Automated Incident Response | SOC Automation Home Lab |
+Active Directory Security Monitoring and Automated Incident Response 
+SOC Automation Home Lab 
 
 
 
